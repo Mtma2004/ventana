@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ventana Cola
 
-## Getting Started
+A 3D landing page for a fictional soda brand, with animated cans that move as you scroll.
 
-First, run the development server:
+![Landing page](screenshots/preview-1.jpg)
+
+## Features
+
+- Six 3D soda cans rendered in the browser with Three.js
+- Scroll-driven animation: the cans regroup and the background changes colour
+- Flavor picker: the can spins and the section changes to match each flavor
+- Floating bubbles and an animated wavy background
+- Layout adapts to phones
+
+## How to use
+
+1. Scroll down to see the cans move
+2. In **Choose Your Flavor**, use the left and right arrows to switch between grape, pineapple, apple, strawberry, peach and kiwi
+
+## Run it locally
+
+Requires Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/Mtma2004/ventana.git
+cd ventana
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000. For a production build, run `npm run build` and then `npm start`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Built with
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Next.js 13, React 18, Three.js (React Three Fiber and Drei), GSAP with ScrollTrigger, Zustand, MUI
 
-## Learn More
+## Screenshots
 
-To learn more about Next.js, take a look at the following resources:
+**Scrolling to the flavors section**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![Scrolling to the flavors section](screenshots/preview-2.jpg)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Flavor picker**
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![Flavor picker](screenshots/preview-3.jpg)
